@@ -45,7 +45,6 @@ jobs:
             FRAPPE_BRANCH=v16.7.0
             PYTHON_VERSION=3.14.0
             NODE_VERSION=24.13.0
-          secrets: |
-            "apps_json=apps.json"
+            APPS_JSON=[{\"url\":\"https://github.com/frappe/erpnext\",\"branch\":\"version-16\"}]
           cache-from: type=gha
           cache-to: type=gha,mode=max
